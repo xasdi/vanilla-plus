@@ -37,7 +37,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
-hash = "6577d3d37ef8fe58587cb9e79216e2c2b6ffb0b8d78e09ee36d1271e7c97984c"
+hash = "db2b0435ba6a7f5cabebaec2c45cc4b002935bc1aecf0503edf6bd8ab1f38678"
 metafile = true
 
 [[files]]
