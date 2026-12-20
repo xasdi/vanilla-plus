@@ -117,5 +117,5 @@ metafile = true
 
 [[files]]
 file = "mods/zoomify.pw.toml"
-hash = "4fa27db712e72f48716f02f00752fa3f34ab0305690f81ed8c241f3f829daeee"
+hash = "ae86fdc9623a69c6ce19c2a56e03e86277cb2b28ef766dfa47b992b861322d02"
 metafile = true
