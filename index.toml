@@ -22,7 +22,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "ac8edfb2f6a49d7ba4db8b62c1655453746ac66af0c8de6b17ca4d76001aae83"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
 
 [[files]]
@@ -67,7 +67,7 @@ metafile = true
 
 [[files]]
 file = "mods/placeholder-api.pw.toml"
-hash = "4d3d2ad41a037af6f78e2a6c2908c4098bb0b5c03ad0d2711a0c0c6df5e7a172"
+hash = "acb3c6900a0808dafb0f059abe4cfe1b512255802e446a55149cb734f3fe9556"
 metafile = true
 
 [[files]]
@@ -112,7 +112,7 @@ metafile = true
 
 [[files]]
 file = "mods/yacl.pw.toml"
-hash = "b8cf7111acc042453d826d6fa7725813ac32b65e7b1d026741323387023159a6"
+hash = "6b04a1894eb2c5d70f5c1541a74e04ea3016a2cf9038a2ef3b78b6891f2c73ea"
 metafile = true
 
 [[files]]
