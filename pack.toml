@@ -1,0 +1,13 @@
+name = "Vanilla Gaugany"
+author = "xasdi"
+version = "1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b91bcffe2c1d993da72f2f0b5736a9c278cee98e95ff81e933a7f7e084049c08"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"

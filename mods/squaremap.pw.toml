@@ -1,0 +1,13 @@
+name = "squaremap"
+filename = "squaremap-fabric-mc26.3-1.4.4.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/PFb7ZqK6/versions/RcxpZMGX/squaremap-fabric-mc26.3-1.4.4.jar"
+hash-format = "sha512"
+hash = "19eddf10ef535d6f41ab7ebc62cba337a3e9d3646b5d93b4222a6f400a4a6fa51d0bf8cd5f876a88a85764ce05ac4bfc319bbdf5f2db710f8e8efb505567e6f1"
+
+[update]
+[update.modrinth]
+mod-id = "PFb7ZqK6"
+version = "RcxpZMGX"
