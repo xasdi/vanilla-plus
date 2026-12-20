@@ -1,6 +1,6 @@
 name = "Fabric Language Kotlin"
 filename = "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar"
-side = "server"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar"
